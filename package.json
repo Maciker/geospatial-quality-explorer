@@ -74,7 +74,7 @@
     "@playwright/test": "^1.65.2",
     "@types/node": "^22.10.0",
     "dependency-cruiser": "^18.9.0",
-    "eslint": "^9.39.4",
+    "eslint": "^10.17.0",
     "jscpd": "5.4.3",
     "knip": "^5.88.1",
     "tsx": "4.23.15",
