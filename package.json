@@ -76,7 +76,7 @@
     "dependency-cruiser": "^18.9.0",
     "eslint": "^9.39.4",
     "jscpd": "5.4.3",
-    "knip": "^5.88.1",
+    "knip": "^6.55.0",
     "tsx": "4.23.15",
     "typescript": "^5.7.0",
     "typescript-eslint": "^8.74.0",
